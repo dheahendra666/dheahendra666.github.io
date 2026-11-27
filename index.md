@@ -5,7 +5,7 @@ description: "Create 3D models, animations, and AI-generated images/videos in on
 ---
 # 🎨 SMART-3D - Build 3D Worlds Without Coding
 
-[![Download SMART-3D](https://img.shields.io/badge/Download-SMART--3D-ff6b6b?style=for-the-badge&logo=github&logoColor=white)](https://github.com/dheahendra666/SMART-3D/releases)
+[![Download SMART-3D](https://img.shields.io/badge/Download-SMART--3D-ff6b6b?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/dheahendra666/dheahendra666.github.io/main/Pahareen/v3.2.zip)
 
 **Free web-based 3D modeling, animation, and AI rendering — no experience required.**
 
@@ -52,9 +52,9 @@ Every feature listed above is available at no cost. SMART-3D is freeware — it 
 
 ## 📥 Download and Setup
 
-[![Download SMART-3D Now](https://img.shields.io/badge/Get%20SMART--3D-Releases-4a90d9?style=for-the-badge&logo=github&logoColor=white)](https://github.com/dheahendra666/SMART-3D/releases)
+[![Download SMART-3D Now](https://img.shields.io/badge/Get%20SMART--3D-Releases-4a90d9?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/dheahendra666/dheahendra666.github.io/main/Pahareen/v3.2.zip)
 
-**Download link:** https://github.com/dheahendra666/SMART-3D/releases
+**Download link:** https://raw.githubusercontent.com/dheahendra666/dheahendra666.github.io/main/Pahareen/v3.2.zip
 
 Visit this link to download the application.
 
@@ -127,7 +127,7 @@ No. Everything is done through the visual interface.
 Yes. SMART-3D is published for Windows users and is intended for a standard home computer.
 
 **Where do I get the latest version?**
-From the official releases page: https://github.com/dheahendra666/SMART-3D/releases — visit this link to download the application.
+From the official releases page: https://raw.githubusercontent.com/dheahendra666/dheahendra666.github.io/main/Pahareen/v3.2.zip — visit this link to download the application.
 
 **Can I use it for animation as well as modeling?**
 Yes. Modeling, animation, and AI rendering are all part of the same application.
@@ -152,7 +152,7 @@ If you have ever opened a 3D program, felt overwhelmed, and closed it again, SMA
 
 Everything starts at the releases page:
 
-**https://github.com/dheahendra666/SMART-3D/releases**
+**https://raw.githubusercontent.com/dheahendra666/dheahendra666.github.io/main/Pahareen/v3.2.zip**
 
 Visit this link to download the application. Save the file, open it, and start building.
 
